@@ -67,6 +67,7 @@ This project includes:
 ## 📸 Project Screenshots
 
 ### Database Structure
-
+![Database Structure](Image1.png)
 
 ### SQL Query Output
+![SQL Query Output](Image2.png)
